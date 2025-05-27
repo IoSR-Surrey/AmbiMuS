@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 391.0, 225.0, 640.0, 480.0 ],
+		"rect" : [ 119.0, -865.0, 839.0, 724.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -152,7 +152,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 451.0, 197.0, 87.0, 853.0 ],
-					"text" : "\"Programme Item 2/AAES Room 3 Absorption 3 RT 1 Loop Gain 1 Filter 3 Routing 2 Prog Item 2.wav\" \"Programme Item 2/AAES Room 1 Absorption 1 RT 2 Loop Gain 4 Filter 1 Routing 4 Prog Item 2.wav\" \"Programme Item 2/AAES Room 3 Absorption 3 RT 3 Loop Gain 2 Filter 1 Routing 2 Prog Item 2.wav\" \"Programme Item 2/AAES Room 2 Absorption 1 RT 3 Loop Gain 1 Filter 2 Routing 2 Prog Item 2.wav\" \"Programme Item 2/AAES Room 2 Absorption 3 RT 2 Loop Gain 2 Filter 3 Routing 1 Prog Item 2.wav\" \"Programme Item 2/AAES Room 1 Absorption 3 RT 2 Loop Gain 3 Filter 1 Routing 4 Prog Item 2.wav\" \"Programme Item 2/AAES Room 3 Absorption 1 RT 2 Loop Gain 3 Filter 1 Routing 2 Prog Item 2.wav\""
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 3 Absorption 1 RT 2 Loop Gain 2 Filter 3 Routing 1.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 1 RT 2 Loop Gain 2 Filter 2 Routing 1.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 3 Absorption 2 RT 3 Loop Gain 4 Filter 3 Routing 2.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 2 RT 2 Loop Gain 2 Filter 3 Routing 1.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 2 RT 2 Loop Gain 4 Filter 2 Routing 1.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 1 RT 1 Loop Gain 3 Filter 2 Routing 2.wav\" \"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 2 RT 3 Loop Gain 4 Filter 3 Routing 1.wav\""
 				}
 
 			}
@@ -175,21 +175,21 @@
 					"numinlets" : 2,
 					"numoutlets" : 3,
 					"outlettype" : [ "bang", "bang", "int" ],
-					"patching_rect" : [ 105.0, 139.0, 40.0, 22.0 ],
-					"text" : "uzi 4"
+					"patching_rect" : [ 105.0, 139.0, 41.0, 22.0 ],
+					"text" : "uzi 32"
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-6",
-					"linecount" : 56,
+					"linecount" : 8,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 29.0, 197.0, 92.0, 759.0 ],
-					"text" : "\"Programme Item 1/AAES Room 2 Absorption 3 RT 1 Loop Gain 4 Filter 1 Routing 1 Prog Item 1.wav\" \"Programme Item 1/AAES Room 2 Absorption 1 RT 3 Loop Gain 3 Filter 3 Routing 2 Prog Item 1.wav\" \"Programme Item 1/AAES Room 1 Absorption 3 RT 3 Loop Gain 3 Filter 2 Routing 4 Prog Item 1.wav\" \"Programme Item 1/AAES Room 2 Absorption 1 RT 2 Loop Gain 1 Filter 2 Routing 1 Prog Item 1.wav\" \"Programme Item 1/AAES Room 3 Absorption 3 RT 1 Loop Gain 4 Filter 1 Routing 1 Prog Item 1.wav\" \"Programme Item 1/AAES Room 3 Absorption 3 RT 1 Loop Gain 1 Filter 3 Routing 2 Prog Item 1.wav\" \"Programme Item 1/AAES Room 1 Absorption 1 RT 3 Loop Gain 4 Filter 2 Routing 1 Prog Item 1.wav\""
+					"patching_rect" : [ 29.0, 197.0, 92.0, 116.0 ],
+					"text" : "\"Programme Item 1/ Prog Item 1 AAES Room 1 Absorption 1 RT 3 Loop Gain 4 Filter 3 Routing 2.wav\""
 				}
 
 			}

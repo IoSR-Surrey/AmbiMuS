@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 34.0, 115.0, 1654.0, 888.0 ],
+		"rect" : [ -56.0, -993.0, 1852.0, 959.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -44,20 +44,8 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1434.0, 559.0, 139.0, 22.0 ],
+					"patching_rect" : [ 1470.0, 1443.0, 139.0, 22.0 ],
 					"text" : "s num_non_famil_pages"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-122",
-					"maxclass" : "newobj",
-					"numinlets" : 0,
-					"numoutlets" : 1,
-					"outlettype" : [ "" ],
-					"patching_rect" : [ 1445.0, 494.0, 107.0, 22.0 ],
-					"text" : "r stimuli_per_page"
 				}
 
 			}
@@ -68,7 +56,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1434.0, 464.0, 139.0, 22.0 ],
+					"patching_rect" : [ 1470.0, 1348.0, 139.0, 22.0 ],
 					"text" : "r num_non_famil_stimuli"
 				}
 
@@ -80,8 +68,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
-					"patching_rect" : [ 1434.0, 527.0, 29.5, 22.0 ],
-					"text" : "/"
+					"patching_rect" : [ 1470.0, 1411.0, 29.5, 22.0 ],
+					"text" : "/ 7"
 				}
 
 			}
@@ -123,7 +111,6 @@
 				"box" : 				{
 					"fontface" : 1,
 					"fontsize" : 30.0,
-					"hidden" : 1,
 					"id" : "obj-178",
 					"linecount" : 3,
 					"maxclass" : "comment",
@@ -158,7 +145,6 @@
 , 			{
 				"box" : 				{
 					"fontsize" : 20.0,
-					"hidden" : 1,
 					"id" : "obj-48",
 					"maxclass" : "textbutton",
 					"numinlets" : 1,
@@ -219,7 +205,6 @@
 					"angle" : 270.0,
 					"grad1" : [ 1.0, 1.0, 1.0, 1.0 ],
 					"grad2" : [ 1.0, 0.901960784313726, 0.847058823529412, 1.0 ],
-					"hidden" : 1,
 					"id" : "obj-114",
 					"maxclass" : "panel",
 					"mode" : 1,
@@ -1350,7 +1335,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1639.0, 300.5, 93.0, 127.0 ],
+					"patching_rect" : [ 1992.0, 1344.0, 93.0, 127.0 ],
 					"text" : "This section needs to be here (on the right) to ensure these vars are updated before the Load Stimuli section on reset_patch"
 				}
 
@@ -1443,6 +1428,7 @@
 , 			{
 				"box" : 				{
 					"fontsize" : 16.0,
+					"hidden" : 1,
 					"id" : "obj-258",
 					"linecount" : 2,
 					"maxclass" : "comment",
@@ -1536,7 +1522,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1433.0, 300.5, 188.0, 24.0 ],
+					"patching_rect" : [ 1786.0, 1344.0, 188.0, 24.0 ],
 					"text" : "Num Stimuli and Pages"
 				}
 
@@ -1782,20 +1768,8 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1294.0, 401.5, 81.0, 22.0 ],
+					"patching_rect" : [ 1647.0, 1445.0, 81.0, 22.0 ],
 					"text" : "s num_pages"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-195",
-					"maxclass" : "newobj",
-					"numinlets" : 0,
-					"numoutlets" : 1,
-					"outlettype" : [ "" ],
-					"patching_rect" : [ 1305.0, 336.5, 107.0, 22.0 ],
-					"text" : "r stimuli_per_page"
 				}
 
 			}
@@ -1806,7 +1780,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1294.0, 306.5, 109.0, 22.0 ],
+					"patching_rect" : [ 1647.0, 1350.0, 109.0, 22.0 ],
 					"text" : "r total_num_stimuli"
 				}
 
@@ -1818,8 +1792,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
-					"patching_rect" : [ 1294.0, 369.5, 29.5, 22.0 ],
-					"text" : "/"
+					"patching_rect" : [ 1647.0, 1413.0, 29.5, 22.0 ],
+					"text" : "/ 7"
 				}
 
 			}
@@ -1830,7 +1804,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1537.0, 330.5, 89.0, 100.0 ],
+					"patching_rect" : [ 1890.0, 1374.0, 89.0, 100.0 ],
 					"text" : "This is fairly hard-coded; if you want to change this number, a few areas need to be updated"
 				}
 
@@ -1841,7 +1815,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1421.0, 404.5, 109.0, 22.0 ],
+					"patching_rect" : [ 1768.0, 1445.0, 109.0, 22.0 ],
 					"text" : "s stimuli_per_page"
 				}
 
@@ -1853,7 +1827,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1421.0, 369.5, 29.5, 22.0 ],
+					"patching_rect" : [ 1768.0, 1410.0, 29.5, 22.0 ],
 					"text" : "7"
 				}
 
@@ -1865,7 +1839,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 1421.0, 336.5, 79.0, 22.0 ],
+					"patching_rect" : [ 1768.0, 1377.0, 79.0, 22.0 ],
 					"text" : "r reset_patch"
 				}
 
@@ -2354,7 +2328,6 @@
 			}
 , 			{
 				"box" : 				{
-					"active" : 0,
 					"fontsize" : 20.0,
 					"id" : "obj-18",
 					"maxclass" : "textbutton",
@@ -2398,78 +2371,78 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-56",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 700.0, 921.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 2 RT 3 Loop Gain 4 Filter 3 Routing 1.wav\""
+					"patching_rect" : [ 700.0, 921.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 2 RT 2 Loop Gain 1 Filter 2 Routing 1.wav\""
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-55",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 678.0, 889.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 2 RT 3 Loop Gain 4 Filter 2 Routing 1.wav\""
+					"patching_rect" : [ 678.0, 889.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 1 RT 1 Loop Gain 4 Filter 2 Routing 1.wav\""
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-54",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 657.0, 854.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 2 RT 1 Loop Gain 3 Filter 3 Routing 1.wav\""
+					"patching_rect" : [ 657.0, 854.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 1 RT 3 Loop Gain 3 Filter 2 Routing 2.wav\""
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-53",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 636.0, 816.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 1 RT 3 Loop Gain 4 Filter 3 Routing 5.wav\""
+					"patching_rect" : [ 636.0, 816.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 2 RT 1 Loop Gain 3 Filter 3 Routing 1.wav\""
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-52",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 613.0, 785.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 1 RT 3 Loop Gain 4 Filter 3 Routing 4.wav\""
+					"patching_rect" : [ 613.0, 785.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 2 Absorption 2 RT 3 Loop Gain 4 Filter 3 Routing 4.wav\""
 				}
 
 			}
 , 			{
 				"box" : 				{
 					"id" : "obj-51",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 592.0, 751.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 1 RT 2 Loop Gain 1 Filter 3 Routing 1.wav\""
+					"patching_rect" : [ 592.0, 751.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 1 RT 3 Loop Gain 4 Filter 3 Routing 2.wav\""
 				}
 
 			}
@@ -2523,13 +2496,13 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-15",
-					"linecount" : 13,
+					"linecount" : 14,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 570.0, 715.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 1 Absorption 1 RT 1 Loop Gain 3 Filter 1 Routing 1.wav\""
+					"patching_rect" : [ 570.0, 715.909090161323547, 55.0, 196.0 ],
+					"text" : "\"Programme Item 2/ Prog Item 2 AAES Room 1 Absorption 1 RT 2 Loop Gain 2 Filter 3 Routing 1.wav\""
 				}
 
 			}
@@ -2983,7 +2956,7 @@
 					"mode" : 0,
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 1276.0, 288.5, 354.778409615159035, 150.0 ],
+					"patching_rect" : [ 1457.0, 1333.0, 527.0, 149.0 ],
 					"proportion" : 0.5
 				}
 
@@ -3256,13 +3229,6 @@
 				"patchline" : 				{
 					"destination" : [ "obj-119", 0 ],
 					"source" : [ "obj-120", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-126", 1 ],
-					"source" : [ "obj-122", 0 ]
 				}
 
 			}
@@ -3657,13 +3623,6 @@
 				"patchline" : 				{
 					"destination" : [ "obj-193", 0 ],
 					"source" : [ "obj-194", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-193", 1 ],
-					"source" : [ "obj-195", 0 ]
 				}
 
 			}
