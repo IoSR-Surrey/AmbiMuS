@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ -56.0, -993.0, 1852.0, 959.0 ],
+		"rect" : [ 34.0, 100.0, 1660.0, 912.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -102,7 +102,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 426.0, 383.0, 32.0, 22.0 ],
+					"patching_rect" : [ 418.0, 416.5, 32.0, 22.0 ],
 					"text" : "print"
 				}
 
@@ -1576,10 +1576,10 @@
 					"id" : "obj-246",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
-					"numoutlets" : 3,
-					"outlettype" : [ "bang", "bang", "bang" ],
-					"patching_rect" : [ 462.0, 137.0, 42.0, 22.0 ],
-					"text" : "t b b b"
+					"numoutlets" : 4,
+					"outlettype" : [ "bang", "bang", "bang", "bang" ],
+					"patching_rect" : [ 448.0, 133.0, 52.0, 22.0 ],
+					"text" : "t b b b b"
 				}
 
 			}
@@ -2655,7 +2655,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 525.0, 137.0, 75.0, 22.0 ],
+					"patching_rect" : [ 521.0, 133.0, 75.0, 22.0 ],
 					"text" : "types WAVE"
 				}
 
@@ -3838,9 +3838,9 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-10", 0 ],
-					"midpoints" : [ 494.5, 167.909090161323547, 496.5, 167.909090161323547 ],
+					"midpoints" : [ 490.5, 167.909090161323547, 496.5, 167.909090161323547 ],
 					"order" : 2,
-					"source" : [ "obj-246", 2 ]
+					"source" : [ "obj-246", 3 ]
 				}
 
 			}
@@ -3848,24 +3848,23 @@
 				"patchline" : 				{
 					"destination" : [ "obj-268", 0 ],
 					"order" : 1,
-					"source" : [ "obj-246", 2 ]
+					"source" : [ "obj-246", 3 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-270", 0 ],
-					"midpoints" : [ 483.0, 313.5, 556.5, 313.5 ],
-					"order" : 1,
-					"source" : [ "obj-246", 1 ]
+					"midpoints" : [ 479.5, 313.5, 556.5, 313.5 ],
+					"source" : [ "obj-246", 2 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-32", 0 ],
-					"midpoints" : [ 471.5, 321.636358499526978, 496.5, 321.636358499526978 ],
-					"source" : [ "obj-246", 0 ]
+					"midpoints" : [ 468.5, 321.636358499526978, 496.5, 321.636358499526978 ],
+					"source" : [ "obj-246", 1 ]
 				}
 
 			}
@@ -3873,16 +3872,15 @@
 				"patchline" : 				{
 					"destination" : [ "obj-8", 0 ],
 					"order" : 0,
-					"source" : [ "obj-246", 2 ]
+					"source" : [ "obj-246", 3 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-88", 0 ],
-					"midpoints" : [ 483.0, 302.5, 615.5, 302.5 ],
-					"order" : 0,
-					"source" : [ "obj-246", 1 ]
+					"midpoints" : [ 457.5, 302.5, 615.5, 302.5 ],
+					"source" : [ "obj-246", 0 ]
 				}
 
 			}
@@ -4180,7 +4178,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-11", 0 ],
-					"midpoints" : [ 471.5, 125.454531311988831, 534.5, 125.454531311988831 ],
+					"midpoints" : [ 471.5, 125.454531311988831, 530.5, 125.454531311988831 ],
 					"order" : 0,
 					"source" : [ "obj-35", 0 ]
 				}
