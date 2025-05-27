@@ -514,7 +514,7 @@
 					"patching_rect" : [ -263.0, 737.5, 246.0, 33.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 147.0, 609.0, 253.0, 33.0 ],
-					"text" : "Extremely unpleasant",
+					"text" : "Very unpleasant",
 					"textjustification" : 2
 				}
 
@@ -1443,6 +1443,7 @@
 , 			{
 				"box" : 				{
 					"fontsize" : 16.0,
+					"hidden" : 1,
 					"id" : "obj-258",
 					"linecount" : 2,
 					"maxclass" : "comment",
@@ -2354,7 +2355,6 @@
 			}
 , 			{
 				"box" : 				{
-					"active" : 0,
 					"fontsize" : 20.0,
 					"id" : "obj-18",
 					"maxclass" : "textbutton",
@@ -2404,7 +2404,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 700.0, 921.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 3 Loop Gain 3 Filter 2 Routing 4 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 3 Absorption 1 RT 3 Loop Gain 4 Filter 2 Routing 1.wav\""
 				}
 
 			}
@@ -2417,7 +2417,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 678.0, 889.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 3 Loop Gain 2 Filter 1 Routing 2 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 3 Absorption 1 RT 1 Loop Gain 4 Filter 2 Routing 1.wav\""
 				}
 
 			}
@@ -2430,7 +2430,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 657.0, 854.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 3 Loop Gain 1 Filter 3 Routing 3 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 2 Absorption 2 RT 2 Loop Gain 2 Filter 3 Routing 1.wav\""
 				}
 
 			}
@@ -2443,7 +2443,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 636.0, 816.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 2 Loop Gain 4 Filter 2 Routing 1 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 2 Absorption 2 RT 1 Loop Gain 4 Filter 2 Routing 1.wav\""
 				}
 
 			}
@@ -2456,7 +2456,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 613.0, 785.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 2 Loop Gain 3 Filter 1 Routing 3 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 2 Absorption 2 RT 1 Loop Gain 1 Filter 2 Routing 1.wav\""
 				}
 
 			}
@@ -2469,7 +2469,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 592.0, 751.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 2 Loop Gain 2 Filter 2 Routing 1 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 2 Absorption 1 RT 3 Loop Gain 3 Filter 2 Routing 2.wav\""
 				}
 
 			}
@@ -2529,7 +2529,7 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
 					"patching_rect" : [ 570.0, 715.909090161323547, 55.0, 183.0 ],
-					"text" : "\"Familiarisation/AAES Room 3 Absorption 3 RT 2 Loop Gain 1 Filter 2 Routing 3 Prog Item 1.wav\""
+					"text" : "\"Familiarisation/ Prog Item 1 AAES Room 2 Absorption 1 RT 2 Loop Gain 2 Filter 2 Routing 2.wav\""
 				}
 
 			}
